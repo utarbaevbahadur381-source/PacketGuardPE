@@ -1,0 +1,11 @@
+limits:
+  window-ms: 1000
+  max-total-packets-per-window: 450
+  max-window-clicks-per-window: 35
+  max-payload-bytes: 32768
+  book:
+    max-pages: 100
+    max-page-length: 1024
+    max-title-length: 32
+  kick-on-violation: true
+  kick-message: "<red>Обнаружена аномальная сетевая активность (PacketGuard)"

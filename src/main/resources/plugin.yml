@@ -1,0 +1,10 @@
+name: PacketGuardPE
+version: 2.0.0
+main: dev.saka.guard.PacketGuardPEPlugin
+api-version: '1.21'
+depend: [packetevents]
+description: Netty-уровень фильтрации краш-пакетов через PacketEvents
+commands:
+  packetguard:
+    description: Перезагрузка конфигурации
+    permission: packetguard.admin
